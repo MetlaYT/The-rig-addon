@@ -46,6 +46,10 @@
 
 
 
+## ❤️ Поддержать
+
+Аддон бесплатный. Если он экономит вам время, можно поддержать разработку: **[DonationAlerts](https://www.donationalerts.com/r/metla_)**
+
 ## 🙏 Благодарности
 
 - [TheRatmir](https://theratmir.github.io/TheRatmir-Portfolio/) — автор оригинальных ригов

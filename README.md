@@ -46,6 +46,10 @@
 
 
 
+## ❤️ Support
+
+The addon is free. If it saves you time, you can support development: **[DonationAlerts](https://www.donationalerts.com/r/metla_)**
+
 ## 🙏 Acknowledgments
 
 - [TheRatmir](https://theratmir.github.io/TheRatmir-Portfolio/) — author of the original rigs
